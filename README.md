@@ -2,7 +2,7 @@
 
 A lightweight, read-only Python diagnostic script to inspect **context bloat**, **oversized skills/prompts**, **stale references**, and **scheduled-job drift** in personal AI agent workspaces (built for Meta Muse, adaptable to any Markdown-based agent setup such as Claude Code or custom agent directories).
 
-> Companion tool for the *Story of AI* post: **[The More You Use Your AI Partner, the Heavier It Gets](YOUR_SUBSTACK_POST_URL)**
+> Companion tool for the *Story of AI* post: **[The More You Use Your AI Partner, the Heavier It Gets](https://storyofai.substack.com/p/the-more-you-use-your-ai-partner)**
 
 ---
 
