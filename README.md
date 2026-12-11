@@ -1,4 +1,4 @@
-# muse-audit-diag
+# agent-memory-checkup
 
 A lightweight, read-only Python diagnostic script to inspect **context bloat**, **oversized skills/prompts**, **stale references**, and **scheduled-job drift** in personal AI agent workspaces (built for Meta Muse, adaptable to Claude Code, Cursor, or any Markdown-based agent setup).
 
@@ -20,7 +20,7 @@ If you use **Meta Muse** (or another AI agent with shell access), you do not nee
 
 Copy and send this message to your AI partner — it will check that the script is read-only and safe before running it for you:
 
-> Please inspect `https://github.com/prediloop/muse-audit-diag/blob/main/muse_audit_diag.py` first to confirm it is read-only and safe (no deletions or external uploads). If it is safe, run it against my workspace and tell me in plain language:
+> Please inspect `https://github.com/prediloop/agent-memory-checkup/blob/main/agent_memory_checkup.py` first to confirm it is read-only and safe (no deletions or external uploads). If it is safe, run it against my workspace and tell me in plain language:
 > 1. Which 3 files are making you re-read the most on every turn
 > 2. One safe thing we can trim or move out today in under 5 minutes
 > Then I'll open a fresh chat to see how much lighter it feels!
@@ -32,11 +32,11 @@ Copy and send this message to your AI partner — it will check that the script 
 Requires Python 3.9+ (standard library only — zero external dependencies).
 
 ```bash
-git clone https://github.com/prediloop/muse-audit-diag.git
-cd muse-audit-diag
+git clone https://github.com/prediloop/agent-memory-checkup.git
+cd agent-memory-checkup
 
 # Default run (targets Meta Muse workspace layout)
-python3 muse_audit_diag.py \
+python3 agent_memory_checkup.py \
   --home "$HOME" \
   --workspace "$HOME/workspace" \
   --skills-dir "$HOME/workspace/custom-skills"
@@ -48,13 +48,13 @@ Without arguments, the defaults point at Meta Muse's directory layout. For other
 
 ```bash
 # Example: Claude Code
-python3 muse_audit_diag.py \
+python3 agent_memory_checkup.py \
   --workspace "$PWD" \
   --def-files "CLAUDE.md" \
   --skills-dir "$HOME/.claude/skills"
 
 # Example: Cursor / Custom agent workspace
-python3 muse_audit_diag.py \
+python3 agent_memory_checkup.py \
   --workspace "$PWD" \
   --def-files ".cursorrules,AGENTS.md"
 ```
@@ -70,7 +70,7 @@ Muse-specific checks (such as ALIGNMENT_SYNTHESIS.md or `goals/*/crons/`) simply
 * `--legacy-term <TERM>`: Search for leftover references to an old project, brand, or environment name (can be passed multiple times).
 * `--ignore-regex <PATTERN>`: Exclude intentional historical notes or valid paths from legacy-term warnings (can be passed multiple times).
 
-Run `python3 muse_audit_diag.py --help` to see all available options.
+Run `python3 agent_memory_checkup.py --help` to see all available options.
 
 ## Two Measurement Traps to Watch Out For
 
