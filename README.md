@@ -69,6 +69,7 @@ Muse-specific checks (such as ALIGNMENT_SYNTHESIS.md or `goals/*/crons/`) simply
 * `--def-files <FILES>`: Comma-separated list of root definition files to measure.
 * `--legacy-term <TERM>`: Search for leftover references to an old project, brand, or environment name (can be passed multiple times).
 * `--ignore-regex <PATTERN>`: Exclude intentional historical notes or valid paths from legacy-term warnings (can be passed multiple times).
+* `--lang <en|ja>`: Output language (default: en).
 
 Run `python3 agent_memory_checkup.py --help` to see all available options.
 
